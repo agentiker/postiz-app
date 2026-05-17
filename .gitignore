@@ -5,6 +5,8 @@ dist
 tmp
 /out-tsc
 .env
+.env.local
+docker-compose.yaml.bak*
 # dependencies
 node_modules
 

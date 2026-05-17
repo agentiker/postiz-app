@@ -59,3 +59,5 @@ const useCommunity = () => {
 
 - Linting of the project can run only from the root.
 - Use only pnpm.
+
+Before committing any project change, update CHANGELOG.md first. Keep the entry under `## Unreleased`, explain what changed and why, and stage CHANGELOG.md together with the related files. The repository uses `.githooks/pre-commit` and `scripts/verify-changelog.sh` to enforce this rule.
