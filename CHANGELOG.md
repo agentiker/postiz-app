@@ -10,3 +10,4 @@ All notable project changes must be recorded here before commit.
 - Read local provider credentials from ignored environment files instead of committing secrets.
 - Add a project-level changelog rule and pre-commit verification hook.
 - Document the changelog-before-commit rule in the project agent instructions.
+- Add developer docs (`docs/integrations/`) for channel authentication integration covering the shared connect framework and X, Facebook, LinkedIn, and Reddit providers.
